@@ -1,6 +1,6 @@
 # MyApp::Weather
 
-[![Workflow Status](https://github.com/voegelas/MyApp-Weather/actions/workflows/linux.yml/badge.svg)](https://github.com/voegelas/MyApp-Weather/actions)
+[![Workflow Status](https://github.com/voegelas/MyApp-Weather/actions/workflows/linux.yml/badge.svg?branch=main)](https://github.com/voegelas/MyApp-Weather/actions)
 [![Coverage Status](https://coveralls.io/repos/github/voegelas/MyApp-Weather/badge.svg?branch=main)](https://coveralls.io/github/voegelas/MyApp-Weather?branch=main)
 
 MyApp::Weather is a [Mojolicious](https://mojolicious.org/) web application that gets weather forecasts from [MET Norway](https://api.met.no/) and produces web calendars in the iCalendar data format. Calendar events have got a short summary and a longer description of the
